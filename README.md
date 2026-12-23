@@ -129,7 +129,15 @@ Run response (second run with no new requests returns `assignedCount: 0` and the
 - Not deployed. No pagination.
 
 ## Time Spent
-
-8.5hrs
+4.5
 
 ## Screenshots
+
+### Main Dashboard
+![Ops Queue Dashboard](docs/screenshots/dashboard.png)
+
+### Create Request
+![Create Request Form](docs/screenshots/Assigned_New_Task.png)
+
+### Responsive Mobile View
+![Mobile Queue View](docs/screenshots/mobile_view.png)
